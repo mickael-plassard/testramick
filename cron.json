@@ -1,0 +1,8 @@
+{
+  "cron": [
+    {
+      "command": "./testcron.sh",
+      "schedule": "*/10 * * * *"
+    }
+  ]
+}
