@@ -1,4 +1,4 @@
-321# Symfony
+# Symfony
 
 ## Deploying on Scalingo
 
