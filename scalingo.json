@@ -4,5 +4,6 @@
       "amount": 1,
       "size": "S"
     }
-  }
+  },
+  "postdeploy": "dbclient-fetcher pgsql"
 }
