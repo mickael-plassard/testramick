@@ -1,3 +1,5 @@
+test
+
 # Symfony
 
 ## Deploying on Scalingo
